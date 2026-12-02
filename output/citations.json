@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01",
+ "fetched_at": "2026-12-02",
  "source": "OpenAlex",
  "papers": [
   {
@@ -336,7 +336,7 @@
    ],
    "n_authors": 1,
    "venue": "Applied Materials Today",
-   "type": "article",
+   "type": "review",
    "cites": [
     "starrydata2025"
    ]
@@ -372,7 +372,7 @@
    ],
    "n_authors": 5,
    "venue": "Journal of Materials Informatics",
-   "type": "article",
+   "type": "review",
    "cites": [
     "starrydata2025"
    ]
@@ -622,7 +622,7 @@
    ],
    "n_authors": 5,
    "venue": "Materials Science and Engineering R Reports",
-   "type": "article",
+   "type": "review",
    "cites": [
     "starrydata2025"
    ]
@@ -2494,7 +2494,7 @@
    ],
    "n_authors": 4,
    "venue": "npj Computational Materials",
-   "type": "article",
+   "type": "review",
    "cites": [
     "pbte2019"
    ]
@@ -5438,7 +5438,7 @@
    ],
    "n_authors": 1,
    "venue": "Polymer Journal",
-   "type": "article",
+   "type": "review",
    "cites": [
     "pbte2019"
    ]
