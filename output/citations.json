@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02",
+ "fetched_at": "2026-12-03",
  "source": "OpenAlex",
  "papers": [
   {
@@ -984,7 +984,7 @@
    ],
    "n_authors": 6,
    "venue": "Rare Metals",
-   "type": "article",
+   "type": "review",
    "cites": [
     "starrydata2025"
    ]
@@ -1056,7 +1056,7 @@
    ],
    "n_authors": 3,
    "venue": "MRS Bulletin",
-   "type": "article",
+   "type": "review",
    "cites": [
     "pbte2019"
    ]
@@ -1073,7 +1073,7 @@
    ],
    "n_authors": 2,
    "venue": "MRS Bulletin",
-   "type": "article",
+   "type": "review",
    "cites": [
     "pbte2019"
    ]
@@ -1426,8 +1426,8 @@
    "date": "2025-01-01",
    "authors": [
     "Mato, Tomoya",
-    "Kumagai, Masaya",
-    "Katsura, Yukari"
+    "Masaya Kumagai",
+    "Yukari Katsura"
    ],
    "n_authors": 3,
    "venue": "Figshare",
@@ -5667,7 +5667,7 @@
    ],
    "n_authors": 5,
    "venue": "Communications Materials",
-   "type": "article",
+   "type": "review",
    "cites": [
     "pbte2019"
    ]
