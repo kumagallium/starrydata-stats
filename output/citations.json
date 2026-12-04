@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03",
+ "fetched_at": "2026-12-04",
  "source": "OpenAlex",
  "papers": [
   {
@@ -1158,7 +1158,7 @@
    "authors": [
     "Byungki Ryu",
     "Ji Hui Son",
-    "Park, Sungjin"
+    "Sungjin Park"
    ],
    "n_authors": 8,
    "venue": "arXiv",
