@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05",
+ "fetched_at": "2026-12-06",
  "source": "OpenAlex",
  "papers": [
   {
@@ -18,10 +18,28 @@
    "short": "PbTe τ (2019)",
    "authors": "Y. Katsura, M. Kumagai, T. Kodani, M. Kaneshige, Y. Ando, S. Gunji, Y. Imai, H. Ouchi, K. Tobita, K. Kimura, K. Tsuda",
    "journal": "Science and Technology of Advanced Materials 20 (2019) 511–520",
-   "count": 309
+   "count": 310
   }
  ],
  "works": [
+  {
+   "id": "https://openalex.org/W7242453027",
+   "doi": "10.3390/cryst16120765",
+   "title": "Machine Learning-Assisted Prediction of Solar Cell Efficiency in DFT-Guided K2AgAsX6 (X = Cl, Br, I) Lead-Free Double Perovskites",
+   "year": 2026,
+   "date": "2026-11-30",
+   "authors": [
+    "Ghulam Mustafa",
+    "Zaka Ullah",
+    "Shumaiza Abbas"
+   ],
+   "n_authors": 8,
+   "venue": "Crystals",
+   "type": "article",
+   "cites": [
+    "pbte2019"
+   ]
+  },
   {
    "id": "https://openalex.org/W7213273154",
    "doi": "10.1080/27660400.2026.2756911",
