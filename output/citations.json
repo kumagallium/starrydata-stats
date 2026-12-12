@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11",
+ "fetched_at": "2026-12-12",
  "source": "OpenAlex",
  "papers": [
   {
@@ -9,7 +9,7 @@
    "short": "Starrydata (2025)",
    "authors": "Y. Katsura, M. Kumagai, T. Mato, Y. Takada, Y. Ando, E. Fujita, F. Hosono, E. Koyama, F. Mudasar, T. N. T. Phuong, N. Saito, Y. Sakamoto, A. Tanaka, D. Yana, K. Kimura, K. Tsuda, M. Demura",
    "journal": "Science and Technology of Advanced Materials: Methods 5, 1 (2025) 2506976",
-   "count": 31
+   "count": 32
   },
   {
    "key": "pbte2019",
@@ -18,10 +18,28 @@
    "short": "PbTe τ (2019)",
    "authors": "Y. Katsura, M. Kumagai, T. Kodani, M. Kaneshige, Y. Ando, S. Gunji, Y. Imai, H. Ouchi, K. Tobita, K. Kimura, K. Tsuda",
    "journal": "Science and Technology of Advanced Materials 20 (2019) 511–520",
-   "count": 312
+   "count": 313
   }
  ],
  "works": [
+  {
+   "id": "https://openalex.org/W7250407260",
+   "doi": "10.48550/arxiv.2612.17268",
+   "title": "Metallic Thermoelectrics: Scattering back to the metal age",
+   "year": 2026,
+   "date": "2026-12-10",
+   "authors": [
+    "Andrej Pustogow",
+    "Fabian Garmroudi"
+   ],
+   "n_authors": 2,
+   "venue": "arXiv",
+   "type": "preprint",
+   "cites": [
+    "starrydata2025",
+    "pbte2019"
+   ]
+  },
   {
    "id": "https://openalex.org/W7249633866",
    "doi": "10.21203/rs.3.rs-11745309/v1",
@@ -51,6 +69,24 @@
    ],
    "n_authors": 1,
    "venue": "Chemometrics and Intelligent Laboratory Systems",
+   "type": "article",
+   "cites": [
+    "pbte2019"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7250361601",
+   "doi": "10.1016/j.nanoen.2026.112697",
+   "title": "Dopant Engineering Coupled with Defect-Informed Compositional Control for High Thermoelectric Performance in n-Type S-Substituted Bi2Te3",
+   "year": 2026,
+   "date": "2026-12-01",
+   "authors": [
+    "Hiromasa Namiki",
+    "Kazuto Mochizuki",
+    "Tatsuhiko Taniguchi"
+   ],
+   "n_authors": 6,
+   "venue": "Nano Energy",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -2357,24 +2393,6 @@
    "n_authors": 3,
    "venue": "Figshare",
    "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4399658457",
-   "doi": "10.2139/ssrn.4866033",
-   "title": "Thermoelectric Performance of N-Type Bi2s3-Alloyed Bi2te2.7se0.3",
-   "year": 2024,
-   "date": "2024-01-01",
-   "authors": [
-    "Raphael Fortulan",
-    "Adam Brown",
-    "Illia Serhiienko"
-   ],
-   "n_authors": 5,
-   "venue": "SSRN Electronic Journal",
-   "type": "preprint",
    "cites": [
     "pbte2019"
    ]
