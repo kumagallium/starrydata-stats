@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14",
+ "fetched_at": "2026-12-15",
  "source": "OpenAlex",
  "papers": [
   {
@@ -18,10 +18,28 @@
    "short": "PbTe τ (2019)",
    "authors": "Y. Katsura, M. Kumagai, T. Kodani, M. Kaneshige, Y. Ando, S. Gunji, Y. Imai, H. Ouchi, K. Tobita, K. Kimura, K. Tsuda",
    "journal": "Science and Technology of Advanced Materials 20 (2019) 511–520",
-   "count": 313
+   "count": 250
   }
  ],
  "works": [
+  {
+   "id": "https://openalex.org/W7250361601",
+   "doi": "10.1016/j.nanoen.2026.112697",
+   "title": "Dopant engineering coupled with defect-informed compositional control for high thermoelectric performance in n-type S-substituted Bi2Te3",
+   "year": 2026,
+   "date": "2026-12-11",
+   "authors": [
+    "Hiromasa Namiki",
+    "Kazuto Mochizuki",
+    "Tatsuhiko Taniguchi"
+   ],
+   "n_authors": 6,
+   "venue": "Nano Energy",
+   "type": "article",
+   "cites": [
+    "pbte2019"
+   ]
+  },
   {
    "id": "https://openalex.org/W7250407260",
    "doi": "10.48550/arxiv.2612.17268",
@@ -69,24 +87,6 @@
    ],
    "n_authors": 1,
    "venue": "Chemometrics and Intelligent Laboratory Systems",
-   "type": "article",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W7250361601",
-   "doi": "10.1016/j.nanoen.2026.112697",
-   "title": "Dopant Engineering Coupled with Defect-Informed Compositional Control for High Thermoelectric Performance in n-Type S-Substituted Bi2Te3",
-   "year": 2026,
-   "date": "2026-12-01",
-   "authors": [
-    "Hiromasa Namiki",
-    "Kazuto Mochizuki",
-    "Tatsuhiko Taniguchi"
-   ],
-   "n_authors": 6,
-   "venue": "Nano Energy",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -2534,6 +2534,22 @@
    ]
   },
   {
+   "id": "https://openalex.org/W4394441406",
+   "doi": "10.6084/m9.figshare.22565095",
+   "title": "20230406_starrydata2",
+   "year": 2023,
+   "date": "2023-05-31",
+   "authors": [
+    "Tomoya MATO"
+   ],
+   "n_authors": 1,
+   "venue": "Figshare",
+   "type": "dataset",
+   "cites": [
+    "pbte2019"
+   ]
+  },
+  {
    "id": "https://openalex.org/W4362606317",
    "doi": "10.1063/5.0137642",
    "title": "TEXplorer.org: Thermoelectric material properties data platform for experimental and first-principles calculation results",
@@ -2729,24 +2745,6 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394072363",
-   "doi": "10.6084/m9.figshare.24126693",
-   "title": "20230913_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394074240",
    "doi": "10.6084/m9.figshare.24878403",
    "title": "20231221_starrydata2",
@@ -2855,42 +2853,6 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394091396",
-   "doi": "10.6084/m9.figshare.23936823",
-   "title": "20230813_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394091572",
-   "doi": "10.6084/m9.figshare.23807031",
-   "title": "20230731_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394102488",
    "doi": "10.6084/m9.figshare.24377899",
    "title": "20231020_starrydata2",
@@ -2981,24 +2943,6 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394116522",
-   "doi": "10.6084/m9.figshare.23997396",
-   "title": "20230821_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394118299",
    "doi": "10.6084/m9.figshare.24718128",
    "title": "20231204_starrydata2",
@@ -3020,24 +2964,6 @@
    "id": "https://openalex.org/W4394125220",
    "doi": "10.6084/m9.figshare.24224770",
    "title": "20231001_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394128827",
-   "doi": "10.6084/m9.figshare.23948595",
-   "title": "20230815_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -3107,45 +3033,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394143422",
-   "doi": "10.6084/m9.figshare.23995482",
-   "title": "20230821_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394150376",
    "doi": "10.6084/m9.figshare.24501709",
    "title": "20231106_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394155239",
-   "doi": "10.6084/m9.figshare.24033852",
-   "title": "20230826_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -3181,24 +3071,6 @@
    "id": "https://openalex.org/W4394167008",
    "doi": "10.6084/m9.figshare.24639099",
    "title": "20231128_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394168530",
-   "doi": "10.6084/m9.figshare.23934990",
-   "title": "20230812_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -3250,45 +3122,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394181101",
-   "doi": "10.6084/m9.figshare.24084822",
-   "title": "20230906_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394184205",
    "doi": "10.6084/m9.figshare.24417118",
    "title": "20231022_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394184742",
-   "doi": "10.6084/m9.figshare.24187392",
-   "title": "20230924_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -3322,99 +3158,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394186615",
-   "doi": "10.6084/m9.figshare.24088557",
-   "title": "20230907_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394190847",
-   "doi": "10.6084/m9.figshare.24192084",
-   "title": "20230926_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394194490",
-   "doi": "10.6084/m9.figshare.23925039",
-   "title": "20230810_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394200547",
-   "doi": "10.6084/m9.figshare.24018870",
-   "title": "20230824_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394204660",
    "doi": "10.6084/m9.figshare.24716133",
    "title": "20231203_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394205009",
-   "doi": "10.6084/m9.figshare.23980236",
-   "title": "20230818_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -3592,24 +3338,6 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394227900",
-   "doi": "10.6084/m9.figshare.24065940",
-   "title": "20230901_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394227987",
    "doi": "10.6084/m9.figshare.24547612",
    "title": "20231112_starrydata2",
@@ -3682,45 +3410,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394232299",
-   "doi": "10.6084/m9.figshare.23798532",
-   "title": "20230728_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394237409",
    "doi": "10.6084/m9.figshare.24920793",
    "title": "20231231_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394238777",
-   "doi": "10.6084/m9.figshare.23741457",
-   "title": "20230725_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -3826,99 +3518,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394248833",
-   "doi": "10.6084/m9.figshare.24183885",
-   "title": "20230923_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394259267",
-   "doi": "10.6084/m9.figshare.23871543",
-   "title": "20230805_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394263081",
-   "doi": "10.6084/m9.figshare.24188526",
-   "title": "20230925_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394266735",
-   "doi": "10.6084/m9.figshare.24043212",
-   "title": "20230829_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394279207",
    "doi": "10.6084/m9.figshare.24773541",
    "title": "20231209_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394280497",
-   "doi": "10.6084/m9.figshare.24199533",
-   "title": "20230927_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -3955,42 +3557,6 @@
    "id": "https://openalex.org/W4394290471",
    "doi": "10.6084/m9.figshare.24205509",
    "title": "20230928_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394291176",
-   "doi": "10.6084/m9.figshare.24147924",
-   "title": "20230916_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394291284",
-   "doi": "10.6084/m9.figshare.24119415",
-   "title": "20230912_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -4063,24 +3629,6 @@
    "id": "https://openalex.org/W4394297699",
    "doi": "10.6084/m9.figshare.24807924",
    "title": "20231215_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394299642",
-   "doi": "10.6084/m9.figshare.24162771",
-   "title": "20230920_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -4186,42 +3734,6 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394329191",
-   "doi": "10.6084/m9.figshare.24026376",
-   "title": "20230825_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394333760",
-   "doi": "10.6084/m9.figshare.24050820",
-   "title": "20230830_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394337711",
    "doi": "10.6084/m9.figshare.24212745",
    "title": "20230929_starrydata2",
@@ -4294,24 +3806,6 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394367663",
-   "doi": "10.6084/m9.figshare.23928939",
-   "title": "20230811_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394368681",
    "doi": "10.6084/m9.figshare.24435121",
    "title": "20231026_starrydata2",
@@ -4330,81 +3824,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394369745",
-   "doi": "10.6084/m9.figshare.24107220",
-   "title": "20230909_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394370110",
-   "doi": "10.6084/m9.figshare.24168540",
-   "title": "20230921_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394370906",
-   "doi": "10.6084/m9.figshare.23970612",
-   "title": "20230817_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394371134",
    "doi": "10.6084/m9.figshare.24265588",
    "title": "20231008_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394372149",
-   "doi": "10.6084/m9.figshare.23896833",
-   "title": "20230807_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -4456,63 +3878,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394381773",
-   "doi": "10.6084/m9.figshare.23938011",
-   "title": "20230814_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394384491",
-   "doi": "10.6084/m9.figshare.24001362",
-   "title": "20230822_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394388822",
    "doi": "10.6084/m9.figshare.24272203",
    "title": "20231010_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394392702",
-   "doi": "10.6084/m9.figshare.24132825",
-   "title": "20230914_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -4549,24 +3917,6 @@
    "id": "https://openalex.org/W4394403092",
    "doi": "10.6084/m9.figshare.24783273",
    "title": "20231211_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394408068",
-   "doi": "10.6084/m9.figshare.24156453",
-   "title": "20230919_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -4636,79 +3986,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394421326",
-   "doi": "10.6084/m9.figshare.23824464",
-   "title": "20230803_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394425822",
    "doi": "10.6084/m9.figshare.24299032",
    "title": "20231013_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394428515",
-   "doi": "10.6084/m9.figshare.24008616",
-   "title": "20230823_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394441406",
-   "doi": "10.6084/m9.figshare.22565095",
-   "title": "20230406_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO"
-   ],
-   "n_authors": 1,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394441627",
-   "doi": "10.6084/m9.figshare.24039327",
-   "title": "20230828_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -4814,99 +4094,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394457408",
-   "doi": "10.6084/m9.figshare.23991843",
-   "title": "20230819_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394459517",
-   "doi": "10.6084/m9.figshare.24114360",
-   "title": "20230910_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394460558",
-   "doi": "10.6084/m9.figshare.24115842",
-   "title": "20230911_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394460632",
    "doi": "10.6084/m9.figshare.24847836",
    "title": "20231218_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394463392",
-   "doi": "10.6084/m9.figshare.24152031",
-   "title": "20230917_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394469548",
-   "doi": "10.6084/m9.figshare.24139380",
-   "title": "20230915_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -4940,45 +4130,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394478031",
-   "doi": "10.6084/m9.figshare.24003816",
-   "title": "20230822_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394478842",
    "doi": "10.6084/m9.figshare.24756777",
    "title": "20231207_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394483552",
-   "doi": "10.6084/m9.figshare.23960493",
-   "title": "20230816_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -5015,24 +4169,6 @@
    "id": "https://openalex.org/W4394489003",
    "doi": "10.6084/m9.figshare.24317002",
    "title": "20231017_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394491855",
-   "doi": "10.6084/m9.figshare.23901942",
-   "title": "20230808_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -5102,42 +4238,6 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394504282",
-   "doi": "10.6084/m9.figshare.23907570",
-   "title": "20230809_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394504358",
-   "doi": "10.6084/m9.figshare.23839929",
-   "title": "20230804_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394505170",
    "doi": "10.6084/m9.figshare.24442528",
    "title": "20231027_starrydata2",
@@ -5156,117 +4256,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394505605",
-   "doi": "10.6084/m9.figshare.23915115",
-   "title": "20230810_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394507869",
-   "doi": "10.6084/m9.figshare.24101301",
-   "title": "20230908_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394510440",
-   "doi": "10.6084/m9.figshare.23818176",
-   "title": "20230802_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394511202",
    "doi": "10.6084/m9.figshare.24899727",
    "title": "20231224_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394511248",
-   "doi": "10.6084/m9.figshare.24001596",
-   "title": "20230822_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394514365",
-   "doi": "10.6084/m9.figshare.24038322",
-   "title": "20230827_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394516083",
-   "doi": "10.6084/m9.figshare.24175137",
-   "title": "20230922_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
@@ -5318,24 +4310,6 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394520800",
-   "doi": "10.6084/m9.figshare.24153090",
-   "title": "20230918_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394521379",
    "doi": "10.6084/m9.figshare.24534700",
    "title": "20231110_starrydata2",
@@ -5372,60 +4346,6 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394527864",
-   "doi": "10.6084/m9.figshare.24058815",
-   "title": "20230831_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394532325",
-   "doi": "10.6084/m9.figshare.23895891",
-   "title": "20230806_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394534902",
-   "doi": "10.6084/m9.figshare.23812074",
-   "title": "20230801_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394546627",
    "doi": "10.6084/m9.figshare.24901746",
    "title": "20231225_starrydata2",
@@ -5444,63 +4364,9 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4394547997",
-   "doi": "10.6084/m9.figshare.23787342",
-   "title": "20230727_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394548240",
-   "doi": "10.6084/m9.figshare.23751483",
-   "title": "20230726_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
    "id": "https://openalex.org/W4394559449",
    "doi": "10.6084/m9.figshare.24268714",
    "title": "20231009_starrydata2",
-   "year": 2023,
-   "date": "2023-01-01",
-   "authors": [
-    "Tomoya MATO",
-    "Masaya Kumagai",
-    "Yukari Katsura"
-   ],
-   "n_authors": 3,
-   "venue": "Figshare",
-   "type": "dataset",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4394560949",
-   "doi": "10.6084/m9.figshare.23994150",
-   "title": "20230820_starrydata2",
    "year": 2023,
    "date": "2023-01-01",
    "authors": [
