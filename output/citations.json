@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17",
+ "fetched_at": "2026-12-18",
  "source": "OpenAlex",
  "papers": [
   {
@@ -122,7 +122,7 @@
     "寺田光"
    ],
    "n_authors": 6,
-   "venue": "Science and Technology of Advanced Materials Methods",
+   "venue": "Science and Technology of Advanced Materials: Methods",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -210,7 +210,7 @@
     "Dewi Yana"
    ],
    "n_authors": 6,
-   "venue": "Science and Technology of Advanced Materials Methods",
+   "venue": "Science and Technology of Advanced Materials: Methods",
    "type": "article",
    "cites": [
     "starrydata2025",
@@ -637,7 +637,7 @@
     "Sterling G. Baird"
    ],
    "n_authors": 5,
-   "venue": "Machine Learning Science and Technology",
+   "venue": "Machine Learning: Science and Technology",
    "type": "article",
    "cites": [
     "starrydata2025"
@@ -709,7 +709,7 @@
     "Mingsheng Ma"
    ],
    "n_authors": 5,
-   "venue": "Materials Science and Engineering R Reports",
+   "venue": "Materials Science and Engineering: R: Reports",
    "type": "review",
    "cites": [
     "starrydata2025"
@@ -907,7 +907,7 @@
     "Yu Takada"
    ],
    "n_authors": 7,
-   "venue": "Science and Technology of Advanced Materials Methods",
+   "venue": "Science and Technology of Advanced Materials: Methods",
    "type": "article",
    "cites": [
     "starrydata2025",
@@ -962,7 +962,7 @@
     "Seunghyun Oh"
    ],
    "n_authors": 8,
-   "venue": "Science and Technology of Advanced Materials Methods",
+   "venue": "Science and Technology of Advanced Materials: Methods",
    "type": "article",
    "cites": [
     "starrydata2025",
@@ -1177,7 +1177,7 @@
     "Celal Yelgel"
    ],
    "n_authors": 2,
-   "venue": "Advances in Physics X",
+   "venue": "Advances in Physics: X",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -1195,7 +1195,7 @@
     "Tomoya MATO"
    ],
    "n_authors": 17,
-   "venue": "Science and Technology of Advanced Materials Methods",
+   "venue": "Science and Technology of Advanced Materials: Methods",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -1286,7 +1286,7 @@
     "Eiji Koyama"
    ],
    "n_authors": 10,
-   "venue": "Science and Technology of Advanced Materials Methods",
+   "venue": "Science and Technology of Advanced Materials: Methods",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -1357,7 +1357,7 @@
     "Anton O. Oliynyk"
    ],
    "n_authors": 4,
-   "venue": "Journal of Physics Energy",
+   "venue": "Journal of Physics: Energy",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -1411,7 +1411,7 @@
     "Yasushi Kamimura"
    ],
    "n_authors": 4,
-   "venue": "Science and Technology of Advanced Materials Methods",
+   "venue": "Science and Technology of Advanced Materials: Methods",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -2266,7 +2266,7 @@
     "Atsumi Tanaka"
    ],
    "n_authors": 6,
-   "venue": "Science and Technology of Advanced Materials Methods",
+   "venue": "Science and Technology of Advanced Materials: Methods",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -2372,7 +2372,7 @@
     "Hiromasa Kaneko"
    ],
    "n_authors": 1,
-   "venue": "Science and Technology of Advanced Materials Methods",
+   "venue": "Science and Technology of Advanced Materials: Methods",
    "type": "article",
    "cites": [
     "pbte2019"
