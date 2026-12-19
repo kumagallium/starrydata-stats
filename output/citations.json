@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18",
+ "fetched_at": "2026-12-19",
  "source": "OpenAlex",
  "papers": [
   {
@@ -1426,7 +1426,7 @@
    "authors": [
     "Akiyasu Yamamoto",
     "Akinori Yamanaka",
-    "K. Iida"
+    "Kazumasa Iida"
    ],
    "n_authors": 5,
    "venue": "Science and Technology of Advanced Materials",
@@ -1758,7 +1758,7 @@
    "authors": [
     "A. Jabar",
     "S. Idrissi",
-    "L. Bahmad"
+    "Lahoucine Bahmad"
    ],
    "n_authors": 3,
    "venue": "Chinese Journal of Physics",
@@ -2419,7 +2419,7 @@
    "year": 2021,
    "date": "2021-10-13",
    "authors": [
-    "Valentin Stanev",
+    "Valentin G. Stanev",
     "Kamal Kumar Choudhary",
     "Aaron Gilad Kusne"
    ],
@@ -2471,7 +2471,7 @@
    "year": 2021,
    "date": "2021-05-01",
    "authors": [
-    "B. Hinterleitner"
+    "Bernhard Hinterleitner"
    ],
    "n_authors": 1,
    "venue": "reposiTUm (TU Wien)",
