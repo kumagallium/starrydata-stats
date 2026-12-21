@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19",
+ "fetched_at": "2026-12-21",
  "source": "OpenAlex",
  "papers": [
   {
@@ -2335,7 +2335,7 @@
    "authors": [
     "Russlan Jaafreh",
     "Kang Yoo Seong",
-    "Jung-Gu Kim"
+    "Jung‐Gu Kim"
    ],
    "n_authors": 4,
    "venue": "Materials Letters",
