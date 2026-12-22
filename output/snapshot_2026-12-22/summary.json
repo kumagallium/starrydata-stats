@@ -1,0 +1,20 @@
+{
+  "snapshot": "2026-12-22 02:00:01 UTC+0900 (JST)",
+  "papers": 56707,
+  "papers_with_data": 17666,
+  "samples": 107549,
+  "curves": 242028,
+  "data_points": 4879333,
+  "figures": 67480,
+  "unique_dois_in_papers": 56660,
+  "unique_compositions_in_samples": 44004,
+  "samples_per_paper_mean": 6.09,
+  "samples_per_paper_median": 5.0,
+  "samples_per_paper_max": 160,
+  "curves_per_paper_mean": 13.7,
+  "curves_per_paper_median": 9.0,
+  "curves_per_paper_max": 246,
+  "points_per_curve_mean": 20.16,
+  "n_properties": 173,
+  "n_journals": 3040
+}
