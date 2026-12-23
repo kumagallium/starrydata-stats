@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22",
+ "fetched_at": "2026-12-23",
  "source": "OpenAlex",
  "papers": [
   {
@@ -584,7 +584,7 @@
     "Khadija Aliyeva"
    ],
    "n_authors": 2,
-   "venue": "Journal of Materials Science Materials in Electronics",
+   "venue": "Journal of Materials Science: Materials in Electronics",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -690,7 +690,7 @@
     "Sujoy Datta"
    ],
    "n_authors": 4,
-   "venue": "Journal of Physics Condensed Matter",
+   "venue": "Journal of Physics: Condensed Matter",
    "type": "review",
    "cites": [
     "starrydata2025",
@@ -1588,7 +1588,7 @@
     "Illia Serhiienko"
    ],
    "n_authors": 5,
-   "venue": "Physica B Condensed Matter",
+   "venue": "Physica B: Condensed Matter",
    "type": "article",
    "cites": [
     "pbte2019"
