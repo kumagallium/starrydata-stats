@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23",
+ "fetched_at": "2026-12-24",
  "source": "OpenAlex",
  "papers": [
   {
@@ -22,6 +22,24 @@
   }
  ],
  "works": [
+  {
+   "id": "https://openalex.org/W7127299318",
+   "doi": "10.1103/2ffk-zqn8",
+   "title": "Generalizable machine learning framework for half-Heusler thermoelectrics",
+   "year": 2026,
+   "date": "2026-12-22",
+   "authors": [
+    "Shoeb Athar",
+    "Adrien Mecibah",
+    "Philippe Jund"
+   ],
+   "n_authors": 3,
+   "venue": "Physical review. B./Physical review. B",
+   "type": "article",
+   "cites": [
+    "pbte2019"
+   ]
+  },
   {
    "id": "https://openalex.org/W7250361601",
    "doi": "10.1016/j.nanoen.2026.112697",
@@ -123,24 +141,6 @@
    ],
    "n_authors": 6,
    "venue": "Science and Technology of Advanced Materials: Methods",
-   "type": "article",
-   "cites": [
-    "pbte2019"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W7127299318",
-   "doi": "10.1103/2ffk-zqn8",
-   "title": "Generalizable machine learning framework for half-Heusler thermoelectrics",
-   "year": 2026,
-   "date": "2026-11-20",
-   "authors": [
-    "Shoeb Athar",
-    "Adrien Mecibah",
-    "Philippe Jund"
-   ],
-   "n_authors": 3,
-   "venue": "Physical review. B./Physical review. B",
    "type": "article",
    "cites": [
     "pbte2019"
@@ -1583,7 +1583,7 @@
    "year": 2024,
    "date": "2024-07-16",
    "authors": [
-    "Raphael Fortulan",
+    "Raphael Luiz Vicente Fortulan",
     "Adam Brown",
     "Illia Serhiienko"
    ],
@@ -1864,7 +1864,7 @@
    "year": 2024,
    "date": "2024-01-01",
    "authors": [
-    "Raphael Fortulan",
+    "Raphael Luiz Vicente Fortulan",
     "Adam Brown",
     "Illia Serhiienko"
    ],
@@ -1882,7 +1882,7 @@
    "year": 2024,
    "date": "2024-01-01",
    "authors": [
-    "Raphael Fortulan",
+    "Raphael Luiz Vicente Fortulan",
     "Adam Brown",
     "Illia Serhiienko"
    ],
@@ -2227,7 +2227,7 @@
    "authors": [
     "Viktoriia Baibakova",
     "Mahmoud Elzouka",
-    "Sean Lubner"
+    "Sean D. Lubner"
    ],
    "n_authors": 5,
    "venue": "Scientific Data",
