@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24",
+ "fetched_at": "2026-12-25",
  "source": "OpenAlex",
  "papers": [
   {
@@ -2302,7 +2302,7 @@
     "José J. Plata"
    ],
    "n_authors": 6,
-   "venue": "ACS symposium series",
+   "venue": "ACS Symposium Series",
    "type": "conference-paper",
    "cites": [
     "pbte2019"
