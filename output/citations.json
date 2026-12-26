@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25",
+ "fetched_at": "2026-12-26",
  "source": "OpenAlex",
  "papers": [
   {
@@ -9,7 +9,7 @@
    "short": "Starrydata (2025)",
    "authors": "Y. Katsura, M. Kumagai, T. Mato, Y. Takada, Y. Ando, E. Fujita, F. Hosono, E. Koyama, F. Mudasar, T. N. T. Phuong, N. Saito, Y. Sakamoto, A. Tanaka, D. Yana, K. Kimura, K. Tsuda, M. Demura",
    "journal": "Science and Technology of Advanced Materials: Methods 5, 1 (2025) 2506976",
-   "count": 32
+   "count": 33
   },
   {
    "key": "pbte2019",
@@ -18,10 +18,29 @@
    "short": "PbTe τ (2019)",
    "authors": "Y. Katsura, M. Kumagai, T. Kodani, M. Kaneshige, Y. Ando, S. Gunji, Y. Imai, H. Ouchi, K. Tobita, K. Kimura, K. Tsuda",
    "journal": "Science and Technology of Advanced Materials 20 (2019) 511–520",
-   "count": 128
+   "count": 129
   }
  ],
  "works": [
+  {
+   "id": "https://openalex.org/W7254273107",
+   "doi": "10.48550/arxiv.2612.39387",
+   "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+   "year": 2026,
+   "date": "2026-12-23",
+   "authors": [
+    "Yifan Sun",
+    "Zhi Li",
+    "Heyang Chen"
+   ],
+   "n_authors": 7,
+   "venue": "arXiv",
+   "type": "preprint",
+   "cites": [
+    "starrydata2025",
+    "pbte2019"
+   ]
+  },
   {
    "id": "https://openalex.org/W7127299318",
    "doi": "10.1103/2ffk-zqn8",
