@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26",
+ "fetched_at": "2026-12-27",
  "source": "OpenAlex",
  "papers": [
   {
@@ -9,7 +9,7 @@
    "short": "Starrydata (2025)",
    "authors": "Y. Katsura, M. Kumagai, T. Mato, Y. Takada, Y. Ando, E. Fujita, F. Hosono, E. Koyama, F. Mudasar, T. N. T. Phuong, N. Saito, Y. Sakamoto, A. Tanaka, D. Yana, K. Kimura, K. Tsuda, M. Demura",
    "journal": "Science and Technology of Advanced Materials: Methods 5, 1 (2025) 2506976",
-   "count": 33
+   "count": 35
   },
   {
    "key": "pbte2019",
@@ -22,6 +22,39 @@
   }
  ],
  "works": [
+  {
+   "id": "https://openalex.org/W7254253643",
+   "doi": "10.5281/zenodo.25587460",
+   "title": "Thermoelectric Materials Set an Exact Efficiency Limit That No Device Design Can Beat",
+   "year": 2026,
+   "date": "2026-12-24",
+   "authors": [
+    "Dave Goel"
+   ],
+   "n_authors": 1,
+   "venue": "Hexagon",
+   "type": "preprint",
+   "cites": [
+    "starrydata2025"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7254683860",
+   "doi": "10.3390/en0004728856",
+   "title": "Machine Learning for Thermoelectric Materials: Screening, Transport Prediction, Inverse Design, and Claim-Specific Validation",
+   "year": 2026,
+   "date": "2026-12-24",
+   "authors": [
+    "Pascal Boulet",
+    "Marie‐Christine Record"
+   ],
+   "n_authors": 2,
+   "venue": "Energies",
+   "type": "article",
+   "cites": [
+    "starrydata2025"
+   ]
+  },
   {
    "id": "https://openalex.org/W7254273107",
    "doi": "10.48550/arxiv.2612.39387",
@@ -485,6 +518,23 @@
    ]
   },
   {
+   "id": "https://openalex.org/W7171735484",
+   "doi": "10.1007/s10854-026-17989-0",
+   "title": "Galvanomagnetic properties of bulk nanostructured extruded Bi0.85Sb0.15 ⟨Te⟩ samples",
+   "year": 2026,
+   "date": "2026-07-29",
+   "authors": [
+    "Mail Masim Tagiyev",
+    "Khadija Aliyeva"
+   ],
+   "n_authors": 2,
+   "venue": "Journal of Materials Science: Materials in Electronics",
+   "type": "article",
+   "cites": [
+    "pbte2019"
+   ]
+  },
+  {
    "id": "https://openalex.org/W7171619607",
    "doi": "10.48550/arxiv.2607.25039",
    "title": "Citrine Informatics: Chemical & Materials Development Platform",
@@ -590,23 +640,6 @@
    "type": "article",
    "cites": [
     "starrydata2025"
-   ]
-  },
-  {
-   "id": "https://openalex.org/W7171735484",
-   "doi": "10.1007/s10854-026-17989-0",
-   "title": "Galvanomagnetic properties of bulk nanostructured extruded Bi0.85Sb0.15 ⟨Te⟩ samples",
-   "year": 2026,
-   "date": "2026-07-01",
-   "authors": [
-    "Mail Masim Tagiyev",
-    "Khadija Aliyeva"
-   ],
-   "n_authors": 2,
-   "venue": "Journal of Materials Science: Materials in Electronics",
-   "type": "article",
-   "cites": [
-    "pbte2019"
    ]
   },
   {
@@ -776,7 +809,7 @@
    "doi": "10.1007/s40192-026-00446-5",
    "title": "Systematically Verified Experimental Thermoelectric Dataset For Data-driven Approaches",
    "year": 2026,
-   "date": "2026-03-01",
+   "date": "2026-03-05",
    "authors": [
     "Leng Ze Tang",
     "Layla Purdy",
@@ -1133,17 +1166,16 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4413215563",
-   "doi": "10.1557/s43577-025-00956-1",
-   "title": "High throughput and machine learning approaches for thermoelectric materials",
+   "id": "https://openalex.org/W4413162541",
+   "doi": "10.1557/s43577-025-00949-0",
+   "title": "Innovation in thermoelectric materials: From fundamental physics to practical applications",
    "year": 2025,
-   "date": "2025-08-01",
+   "date": "2025-08-13",
    "authors": [
-    "Eric S. Toberer",
-    "Andrew C. Novick",
-    "Elif Ertekin"
+    "Sepideh Akhbarifar",
+    "Mona Zebarjadi"
    ],
-   "n_authors": 3,
+   "n_authors": 2,
    "venue": "MRS Bulletin",
    "type": "review",
    "cites": [
@@ -1151,16 +1183,17 @@
    ]
   },
   {
-   "id": "https://openalex.org/W4413162541",
-   "doi": "10.1557/s43577-025-00949-0",
-   "title": "Innovation in thermoelectric materials: From fundamental physics to practical applications",
+   "id": "https://openalex.org/W4413215563",
+   "doi": "10.1557/s43577-025-00956-1",
+   "title": "High throughput and machine learning approaches for thermoelectric materials",
    "year": 2025,
-   "date": "2025-08-01",
+   "date": "2025-08-11",
    "authors": [
-    "Sepideh Akhbarifar",
-    "Mona Zebarjadi"
+    "Eric S. Toberer",
+    "Andrew C. Novick",
+    "Elif Ertekin"
    ],
-   "n_authors": 2,
+   "n_authors": 3,
    "venue": "MRS Bulletin",
    "type": "review",
    "cites": [
