@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31",
+ "fetched_at": "2027-01-01",
  "source": "OpenAlex",
  "papers": [
   {
@@ -9,7 +9,7 @@
    "short": "Starrydata (2025)",
    "authors": "Y. Katsura, M. Kumagai, T. Mato, Y. Takada, Y. Ando, E. Fujita, F. Hosono, E. Koyama, F. Mudasar, T. N. T. Phuong, N. Saito, Y. Sakamoto, A. Tanaka, D. Yana, K. Kimura, K. Tsuda, M. Demura",
    "journal": "Science and Technology of Advanced Materials: Methods 5, 1 (2025) 2506976",
-   "count": 35
+   "count": 37
   },
   {
    "key": "pbte2019",
@@ -22,6 +22,40 @@
   }
  ],
  "works": [
+  {
+   "id": "https://openalex.org/W7255088681",
+   "doi": "10.5281/zenodo.25750551",
+   "title": "APC Studio for Electronic Design, Multiphysics Simulation, and Optimization",
+   "year": 2026,
+   "date": "2026-12-29",
+   "authors": [
+    "Zhiqian Zhang",
+    "Lili Zhang",
+    "Zhigang Liu"
+   ],
+   "n_authors": 3,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "preprint",
+   "cites": [
+    "starrydata2025"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7255100612",
+   "doi": "10.26434/chemrxiv.15015138/v1",
+   "title": "UWBG Records: A Multimodal Database and Knowledge Graph for Ultrawide-Bandgap Semiconductors",
+   "year": 2026,
+   "date": "2026-12-29",
+   "authors": [
+    "Hang Yin"
+   ],
+   "n_authors": 1,
+   "venue": "ChemRxiv",
+   "type": "preprint",
+   "cites": [
+    "starrydata2025"
+   ]
+  },
   {
    "id": "https://openalex.org/W7254253643",
    "doi": "10.5281/zenodo.25587460",
