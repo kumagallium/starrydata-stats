@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01",
+ "fetched_at": "2027-01-02",
  "source": "OpenAlex",
  "papers": [
   {
@@ -9,7 +9,7 @@
    "short": "Starrydata (2025)",
    "authors": "Y. Katsura, M. Kumagai, T. Mato, Y. Takada, Y. Ando, E. Fujita, F. Hosono, E. Koyama, F. Mudasar, T. N. T. Phuong, N. Saito, Y. Sakamoto, A. Tanaka, D. Yana, K. Kimura, K. Tsuda, M. Demura",
    "journal": "Science and Technology of Advanced Materials: Methods 5, 1 (2025) 2506976",
-   "count": 37
+   "count": 38
   },
   {
    "key": "pbte2019",
@@ -52,6 +52,24 @@
    "n_authors": 1,
    "venue": "ChemRxiv",
    "type": "preprint",
+   "cites": [
+    "starrydata2025"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7254904312",
+   "doi": "10.15330/pcss.27.4.794-804",
+   "title": "Physics-Guided Learning for Synthetic Temperature-Dependent Semiconductor Conductivity: Effects of Closed-Form Model Mismatch",
+   "year": 2026,
+   "date": "2026-12-28",
+   "authors": [
+    "M. H. Khudhur",
+    "I. V. Svyd",
+    "I. R. N. ALRubeei"
+   ],
+   "n_authors": 8,
+   "venue": "Physics and Chemistry of Solid State",
+   "type": "article",
    "cites": [
     "starrydata2025"
    ]
